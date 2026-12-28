@@ -13,7 +13,7 @@ Bilingual (EN / VI) with an interactive neural-network canvas, typed terminal he
 
 Text content lives at the top of the `<script>` block in `index.html`:
 
-- `LINKS` — email, phone, GitHub, LinkedIn, Upwork, resume file name
+- `LINKS` — email, phone, GitHub, LinkedIn, resume file name
 - `I18N` — every UI string in English and Vietnamese
 - `EXPERIENCE`, `PROJECTS`, `SKILLS`, `PUBLICATION`, `CERTS`, `STATS` — the data each section is rendered from
 

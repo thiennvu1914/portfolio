@@ -846,7 +846,6 @@ main{position:relative;z-index:1}
       <div class="socials">
         <a href="#" id="cGithub" target="_blank" rel="noopener" class="social magnet"><svg class="ic"><use href="#i-github"/></svg><span>GitHub</span></a>
         <a href="#" id="cLinkedin" target="_blank" rel="noopener" class="social magnet"><svg class="ic"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a>
-        <a href="#" id="cUpwork" target="_blank" rel="noopener" class="social magnet"><svg class="ic"><use href="#i-briefcase"/></svg><span>Upwork</span></a>
       </div>
     </div>
   </div>
@@ -872,7 +871,6 @@ const LINKS = {
   phoneHref: 'tel:+84346048891',
   github: 'https://github.com/thiennvu1914',
   linkedin: 'https://www.linkedin.com/in/thiennvu1914',
-  upwork: 'https://www.upwork.com/freelancers/~01f0b2d4800312de09',
   resume: 'Ho_Nguyen_Thien_Vu_Resume.pdf', // keep the PDF next to index.html
 };
 
@@ -1034,19 +1032,6 @@ const EXPERIENCE = [
            'Architected and deployed scalable Business Process Automation (BPA) systems, integrating APIs, OCR/LLM extraction, databases, validation, retries, logging and human-in-the-loop review.'],
       vi: ['Phân tích và mô hình hoá quy trình vận hành liên phòng ban, chuyển hoá yêu cầu nghiệp vụ thành các giải pháp tự động hoá ứng dụng AI thiết thực.',
            'Thiết kế và triển khai hệ thống Tự động hoá Quy trình Nghiệp vụ (BPA) có khả năng mở rộng, tích hợp API, trích xuất OCR/LLM, cơ sở dữ liệu, kiểm tra dữ liệu, cơ chế retry, logging và vòng duyệt human-in-the-loop.'],
-    },
-  },
-  {
-    company: 'Upwork', url: LINKS.upwork, location: { en: 'Remote', vi: 'Từ xa' },
-    role: { en: 'AI Automation Engineer / Freelance Developer', vi: 'Kỹ sư Tự động hoá AI / Lập trình viên Freelance' },
-    type: { en: 'Freelance', vi: 'Freelance' },
-    period: { en: 'Jan 2026 — May 2026', vi: '01/2026 — 05/2026' }, current: false,
-    stack: ['Python', 'JavaScript', 'n8n', 'REST APIs', 'Webhooks', 'OCR', 'LLMs', 'PostgreSQL'],
-    bullets: {
-      en: ['Delivered private AI automation and data-pipeline projects for real business operations, including document processing, system integration and workflow optimization.',
-           'Built reliable workflows with custom logic, database operations, validation, error handling, retries and structured review processes.'],
-      vi: ['Thực hiện các dự án tự động hoá AI và data pipeline cho hoạt động kinh doanh thực tế: xử lý tài liệu, tích hợp hệ thống và tối ưu hoá quy trình.',
-           'Xây dựng các workflow tin cậy với logic tuỳ biến, thao tác cơ sở dữ liệu, kiểm tra dữ liệu, xử lý lỗi, retry và quy trình rà soát có cấu trúc.'],
     },
   },
   {
@@ -1229,7 +1214,7 @@ function applyLinks() {
   const mail = `mailto:${LINKS.email}`;
   [['#hGithub', LINKS.github], ['#mGithub', LINKS.github], ['#cGithub', LINKS.github],
    ['#hLinkedin', LINKS.linkedin], ['#mLinkedin', LINKS.linkedin], ['#cLinkedin', LINKS.linkedin],
-   ['#cUpwork', LINKS.upwork], ['#mMail', mail], ['#emailLink', mail], ['#emailBtn', mail],
+   ['#mMail', mail], ['#emailLink', mail], ['#emailBtn', mail],
    ['#phoneBtn', LINKS.phoneHref], ['#resumeBtn', LINKS.resume]].forEach(([s, h]) => { const el = $(s); if (el) el.href = h; });
   $('#emailLink').textContent = LINKS.email;
   $('#phoneText').textContent = LINKS.phone;
