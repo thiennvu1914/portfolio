@@ -6,12 +6,12 @@ Live: https://thiennvu1914.github.io/portfolio/
 
 ## Stack
 
-Single self-contained `index.html` — vanilla HTML / CSS / JS, no build step, no dependencies.
+Vanilla HTML / CSS / JS in `index.html`, no build step. Keep the optimized 3:4 portrait at `assets/thien-vu.webp`.
 Bilingual (EN / VI) with an interactive neural-network canvas, typed terminal hero, streaming "AI chat" bio, 3D tilt cards and scroll animations.
 
 ## Editing content
 
-All content lives at the top of the `<script>` block in `index.html`:
+Text content lives at the top of the `<script>` block in `index.html`:
 
 - `LINKS` — email, phone, GitHub, LinkedIn, Upwork, resume file name
 - `I18N` — every UI string in English and Vietnamese
