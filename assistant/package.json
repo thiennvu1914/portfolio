@@ -1,0 +1,18 @@
+{
+  "name": "thienvu-assistant",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test assistant.test.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": { "wrangler": "4.177.0" },
+  "cloudflare": {
+    "bindings": {
+      "ANTHROPIC_API_KEY": {
+        "description": "Enter your Claude API key as an encrypted Worker secret. Never add it to GitHub or to the portfolio HTML."
+      }
+    }
+  }
+}

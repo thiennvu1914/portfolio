@@ -1,0 +1,101 @@
+// Public, reviewed statements only. IDs are stable across languages and deployments.
+// Both the visitor's browser and the Worker use this list. Never put secrets here.
+const fact = (section, vi, en) => Object.freeze({ section, vi, en });
+export const facts = Object.freeze({
+  intro: fact('about',
+    'Hồ Nguyễn Thiên Vũ là kỹ sư AI tại TP. Hồ Chí Minh. Vũ xây dựng trợ lý dùng mô hình ngôn ngữ, hệ thống thị giác máy tính và quy trình tự động hóa cho doanh nghiệp.',
+    'Ho Nguyen Thien Vu is an AI engineer based in Ho Chi Minh City. He builds language model assistants, computer vision systems and automation for business teams.'),
+  focus: fact('about',
+    'Vũ tập trung vào việc đưa AI vào quy trình thực tế, từ truy xuất tài liệu bằng RAG đến trích xuất dữ liệu bằng OCR và kiểm tra kết quả với người phụ trách.',
+    'His work focuses on putting AI into real workflows, from retrieving documents with RAG to extracting data with OCR and routing results to people for review.'),
+  degree: fact('education',
+    'Vũ học Khoa học Dữ liệu tại Trường Đại học Công nghệ Thông tin, ĐHQG TP.HCM (UIT), giai đoạn 2022–2026. Vũ tốt nghiệp tháng 3/2026 với GPA 3,5/4,0.',
+    'Vu earned a B.Sc. in Data Science at the University of Information Technology, VNU-HCM (UIT), graduating in March 2026 with a 3.5/4.0 GPA. He studied there from 2022 to 2026.'),
+  languages: fact('education',
+    'Tiếng Việt là tiếng mẹ đẻ của Vũ. Trình độ tiếng Anh được ghi trong hồ sơ là B1 theo CEFR.',
+    'Vu is a native Vietnamese speaker. His portfolio lists intermediate English (CEFR B1).'),
+  certs: fact('education',
+    'Tháng 7/2026, Vũ hoàn thành ba chương trình của Google gồm AI Essentials, Prompting Essentials và Agile Essentials.',
+    'In July 2026, Vu completed three Google specializations covering AI Essentials, Prompting Essentials and Agile Essentials.'),
+  roles: fact('experience',
+    'Vũ từng là AI Transformation Specialist tại Sharon Company Limited (06–11/2026) và thực tập sinh AI Engineering tại AI Power (07–12/2025).',
+    'Vu worked as an AI Transformation Specialist at Sharon Company Limited (June–November 2026) and as an AI Engineering Intern at AI Power (July–December 2025).'),
+  sharon: fact('experience',
+    'Từ tháng 6 đến tháng 11/2026, Vũ làm toàn thời gian tại Sharon Company Limited với vai trò Chuyên viên Chuyển đổi AI. Vũ phân tích quy trình liên phòng ban và triển khai các giải pháp tự động hóa.',
+    'From June to November 2026, Vu worked full-time at Sharon Company Limited as an AI Transformation Specialist. He mapped cross-team workflows and implemented automation solutions.'),
+  automation: fact('experience',
+    'Tại Sharon, Vũ dùng n8n, Python, JavaScript, REST API và webhook để kết nối các hệ thống. Quy trình trích xuất dữ liệu bằng OCR và LLM có bước kiểm tra, thử lại khi lỗi, ghi log và chuyển cho người phụ trách duyệt.',
+    'At Sharon, Vu integrated systems using n8n, Python, JavaScript, REST APIs and webhooks. His OCR and LLM workflows included validation, retries, logging and human review.'),
+  aipower: fact('experience',
+    'Tại AI Power (07–12/2025), Vũ nghiên cứu định giá động, mô hình ngôn ngữ và thị giác máy tính. Vũ tích hợp các mô hình vào nguyên mẫu ứng dụng, hỗ trợ đánh giá và demo cho khách hàng.',
+    'At AI Power (July–December 2025), Vu explored dynamic pricing, language models and computer vision. He integrated models into prototypes and supported evaluation and client demos.'),
+  skills: fact('skills',
+    'Vũ lập trình bằng Python, JavaScript và C/C++. Các công cụ chính gồm PyTorch, TensorFlow, scikit-learn, FastAPI, Django, n8n, PostgreSQL và Docker.',
+    'Vu programs in Python, JavaScript and C/C++. His core toolkit includes PyTorch, TensorFlow, scikit-learn, FastAPI, Django, n8n, PostgreSQL and Docker.'),
+  llm: fact('skills',
+    'Về AI tạo sinh, Vũ có kinh nghiệm với RAG, embeddings, tìm kiếm HNSW, LangChain, gọi hàm qua API tương thích OpenAI, tinh chỉnh LoRA và đánh giá LLM.',
+    'His generative AI experience covers RAG, embeddings, HNSW search, LangChain, function calling through OpenAI-compatible APIs, LoRA fine-tuning and LLM evaluation.'),
+  engineering: fact('skills',
+    'Vũ làm việc với FastAPI, Django, Streamlit, REST API, webhook và WebSocket. Hồ sơ cũng liệt kê PostgreSQL, MySQL, SQL Server, SQLite, Docker, Azure và Git.',
+    'Vu works with FastAPI, Django, Streamlit, REST APIs, webhooks and WebSockets. His portfolio also lists PostgreSQL, MySQL, SQL Server, SQLite, Docker, Azure and Git.'),
+  projects: fact('projects',
+    'Sáu dự án trong portfolio gồm trợ lý y tế tiếng Việt, ViMUNCH, nhận diện món ăn, ViLegal, phân loại khối u vú và EAOS. Bạn muốn tìm hiểu dự án nào?',
+    'His six featured projects cover a Vietnamese healthcare assistant, ViMUNCH, food detection, ViLegal, breast tumor classification and EAOS. Which one would you like to explore?'),
+  health: fact('projects',
+    'Với trợ lý y tế tiếng Việt, Vũ xây dựng hệ thống RAG để tìm tài liệu liên quan trước khi tạo câu trả lời. Dự án dùng PhoBERT, Vistral-7B-Chat, HNSW, Django và FastAPI.',
+    'For the Vietnamese healthcare assistant, Vu built a RAG system that retrieves supporting documents before generating a response. The stack included PhoBERT, Vistral-7B-Chat, HNSW, Django and FastAPI.'),
+  health_role: fact('projects',
+    'Từ tháng 10 đến tháng 12/2025, Vũ dẫn dắt nhóm 4 người thực hiện dự án y tế, đồng thời phụ trách kỹ thuật AI và phát triển web, từ chia nhỏ tài liệu và tạo embeddings đến tích hợp backend.',
+    'From October to December 2025, Vu led a four-person healthcare project and worked on AI and web development, from chunking documents and creating embeddings to backend integration.'),
+  vimunch: fact('projects',
+    'ViMUNCH đánh giá khả năng hiểu ẩn dụ tiếng Việt. Vũ xây dựng quy trình gán nhãn, hướng dẫn đánh giá và thử nghiệm 7 mô hình ngôn ngữ ở ba chế độ zero-shot, few-shot và fine-tuning.',
+    'ViMUNCH evaluates how well models understand Vietnamese metaphors. Vu built the annotation pipeline and evaluation guidelines and tested seven language models in zero-shot, few-shot and fine-tuned settings.'),
+  vimunch_role: fact('projects',
+    'Trong dự án ViMUNCH (01/2025–01/2026), Vũ dẫn dắt nhóm 2 người, phụ trách thiết kế dữ liệu, nghiên cứu và phát triển công cụ. Nhóm dùng Python, Django, Selenium, BeautifulSoup và LoRA.',
+    'Vu led a two-person ViMUNCH team from January 2025 to January 2026, working on data engineering, research and tooling with Python, Django, Selenium, BeautifulSoup and LoRA.'),
+  food: fact('projects',
+    'Trong hệ thống nhận diện món ăn, Vũ dùng SSIM và độ chênh giữa các khung hình để chỉ chạy mô hình phát hiện khi vùng ảnh thay đổi. Cách này giảm 90–95% số lần gọi mô hình khi xử lý video trực tiếp.',
+    'For food detection, Vu used SSIM and frame differences to identify changes in image regions. This reduced detector calls by 90–95% during streaming.'),
+  food_role: fact('projects',
+    'Vũ tự thực hiện dự án nhận diện món ăn từ tháng 11 đến tháng 12/2025, sử dụng Python, YOLOE, MobileCLIP, SSIM, FastAPI, WebSocket và SQLite.',
+    'Vu built the food detection project independently in November–December 2025 with Python, YOLOE, MobileCLIP, SSIM, FastAPI, WebSocket and SQLite.'),
+  vilegal: fact('projects',
+    'Với ViLegal, nhóm xây dựng 9.667 cặp tiền đề và giả thuyết thuộc 23 lĩnh vực từ hơn 3.000 văn bản pháp luật. Các thử nghiệm với XLM-R và CafeBERT đạt độ chính xác trên 92%.',
+    'For ViLegal, the team built 9,667 premise–hypothesis pairs across 23 domains from over 3,000 legal documents. Evaluations with XLM-R and CafeBERT achieved over 92% accuracy.'),
+  vilegal_role: fact('projects',
+    'Vũ phụ trách kỹ thuật dữ liệu trong nhóm ViLegal gồm 3 người (10–12/2024), thu thập, làm sạch và chuẩn hóa văn bản pháp luật tiếng Việt.',
+    'Vu was the data engineer on the three-person ViLegal team (October–December 2024). He collected, cleaned and structured Vietnamese legal documents.'),
+  tumor: fact('projects',
+    'Trong dự án phân loại khối u vú trên bộ dữ liệu Wisconsin, Vũ dẫn dắt nhóm 3 người (02–06/2024). Nhóm dùng PCA và GridSearchCV với SVM, Random Forest và hồi quy logistic, đạt accuracy và F1 trên 95%.',
+    'Vu led a team of three on the Wisconsin breast tumor classification project (February–June 2024). With PCA and GridSearchCV, the SVM, Random Forest and logistic regression models scored above 95% on accuracy and F1.'),
+  eaos: fact('publication',
+    'Vũ là đồng tác giả bài báo “Online Information Extraction System (EAOS) for Social Media Comments” tại PACLIC 2025. Vũ đóng góp vào xử lý dữ liệu, backend, API, đánh giá thực nghiệm và viết bài.',
+    'Vu co-authored “Online Information Extraction System (EAOS) for Social Media Comments” at PACLIC 2025. He contributed to data processing, backend and API development, evaluation and writing.'),
+  leadership: fact('projects',
+    'Vũ từng dẫn dắt nhóm 4 người xây dựng trợ lý y tế, nhóm 2 người nghiên cứu ViMUNCH và nhóm 3 người phân loại khối u vú.',
+    'Vu led teams of four on the healthcare assistant, two on ViMUNCH and three on the breast tumor classifier.'),
+  contact: fact('contact',
+    'Vũ sẵn sàng trao đổi về cơ hội hợp tác. Bạn có thể viết thư đến thiennvu1914@gmail.com hoặc dùng LinkedIn và số điện thoại công khai ở mục Liên hệ.',
+    'Vu is open to collaboration. Email thiennvu1914@gmail.com or use the LinkedIn and phone links in Contact.'),
+  resume: fact('about',
+    'Bạn có thể tải CV tiếng Anh của Vũ dưới dạng PDF bằng liên kết dưới đây.',
+    'You can download Vu’s English résumé as a PDF below.')
+});
+
+export const ids = Object.keys(facts);
+export const validId = id => typeof id === 'string' && Object.hasOwn(facts, id);
+
+export const notices = {
+  off_topic: {
+    vi: 'Mình chỉ trả lời về Thiên Vũ. Bạn có thể hỏi về kinh nghiệm, kỹ năng hoặc một dự án của Vũ.',
+    en: 'I can only answer questions about Thien Vu. Try asking about his experience, skills or a project.'
+  },
+  unknown: {
+    vi: 'Hồ sơ công khai của Vũ chưa có thông tin này. Bạn có thể hỏi trực tiếp Vũ qua mục Liên hệ.',
+    en: 'That detail is not in Vu’s public profile. You can ask him directly through Contact.'
+  },
+  private: {
+    vi: 'Mình chỉ có thể chia sẻ thông tin nghề nghiệp mà Vũ đã công khai.',
+    en: 'I can only share professional information that Vu has made public.'
+  }
+};
