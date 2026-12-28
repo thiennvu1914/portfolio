@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ho Nguyen Thien Vu — AI Engineer & AI Automation Specialist">
 <meta property="og:description" content="Production RAG · LLM agents · Computer vision · n8n automation">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%235FE3C8'/%3E%3Cstop offset='1' stop-color='%23FFB547'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23061418'/%3E%3Ccircle cx='18' cy='20' r='5' fill='url(%23g)'/%3E%3Ccircle cx='46' cy='18' r='5' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='44' r='6' fill='url(%23g)'/%3E%3Cpath d='M18 20L46 18L32 44Z' fill='none' stroke='url(%23g)' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Crect%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%229%22%20fill%3D%22%23061418%22/%3E%3Cg%20transform%3D%22translate%281%204%29%22%3E%3Cpath%20d%3D%22M1%204H19.7L17.6%209H12.8V28H7.5V9H1Z%22%20fill%3D%22%235fe3c8%22/%3E%3Cpath%20d%3D%22M15.6%2012H21.3L25.2%2021.2L31.9%204H37.8L27.6%2028H22.7Z%22%20fill%3D%22%235fe3c8%22/%3E%3Cpath%20d%3D%22M24%204H29.1L27%209H22Z%22%20fill%3D%22%23ffb547%22/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preload" as="image" href="assets/thien-vu.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -89,13 +89,12 @@ ul{margin:0;padding:0;list-style:none}
 .nav.scrolled{background:rgba(6,20,24,.96)}
 .nav.scrolled::after{opacity:1}
 .nav-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px;width:min(1180px,100% - 48px);margin-inline:auto}
-.logo{display:flex;align-items:center;gap:10px;font:600 17px var(--display);letter-spacing:-.01em}
-.logo-text b{font-weight:600;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.logo-mark{position:relative;width:30px;height:30px;border-radius:10px;border:1px solid var(--border2);background:var(--panel);display:grid;place-items:center;overflow:hidden}
-.logo-mark i{position:absolute;width:5px;height:5px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
-.logo-mark i:nth-child(1){top:7px;left:7px;animation:blink 2.4s infinite}
-.logo-mark i:nth-child(2){top:7px;right:7px;background:var(--violet);box-shadow:0 0 8px var(--violet);animation:blink 2.4s .8s infinite}
-.logo-mark i:nth-child(3){bottom:7px;left:50%;transform:translateX(-50%);background:var(--pink);box-shadow:0 0 8px var(--pink);animation:blink 2.4s 1.6s infinite}
+.logo{display:inline-flex;align-items:center;gap:9px;white-space:nowrap;color:#f1fcfa;font:700 21px var(--display);letter-spacing:-.045em}
+.logo-mark{flex:none}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .logo-mark{transition:transform .2s var(--ease)}
+  .logo:hover .logo-mark{transform:translateY(-2px)}
+}
 @keyframes blink{0%,100%{opacity:.5}50%{opacity:1}}
 .nav-links{display:flex;gap:4px}
 .nav-links a{position:relative;padding:8px 13px;border-radius:10px;font-size:14px;font-weight:500;color:var(--muted);transition:color .25s,background .25s}
@@ -320,7 +319,8 @@ main{position:relative;z-index:1}
 }
 @media (max-width:375px){
   .nav-right{gap:8px}
-  .logo{font-size:16px;gap:7px}
+  .logo{font-size:18px;gap:7px}
+  .logo-mark{width:32px;height:28px}
   .hero-cta .btn{font-size:14px;padding:12px}
   .chip{font-size:10px;padding:6px 8px}
   .holo-cap{font-size:10px;padding:6px 8px}
@@ -598,9 +598,13 @@ main{position:relative;z-index:1}
 <!-- Navigation -->
 <header class="nav" id="nav">
   <div class="nav-inner">
-    <a href="#hero" class="logo" aria-label="Home">
-      <span class="logo-mark"><i></i><i></i><i></i></span>
-      <span class="logo-text">thienvu<b>.ai</b></span>
+    <a href="#hero" class="logo" aria-label="Thiên Vũ — Home" data-i18n-aria="nav.home">
+      <svg class="logo-mark" width="37" height="32" viewBox="0 0 40 32" fill="none" aria-hidden="true">
+        <path d="M1 4H19.7L17.6 9H12.8V28H7.5V9H1Z" fill="#5fe3c8"/>
+        <path d="M15.6 12H21.3L25.2 21.2L31.9 4H37.8L27.6 28H22.7Z" fill="#5fe3c8"/>
+        <path d="M24 4H29.1L27 9H22Z" fill="#ffb547"/>
+      </svg>
+      <span>Thiên Vũ</span>
     </a>
     <nav class="nav-links" aria-label="Primary">
       <a href="#about" data-i18n="nav.about">About</a>
@@ -648,7 +652,7 @@ main{position:relative;z-index:1}
 <section id="hero" class="hero">
   <div class="container hero-grid">
     <div class="hero-copy">
-      <div class="status"><span class="status-dot"></span><span data-i18n="hero.status">AI Transformation Specialist @ Sharon Company</span></div>
+      <div class="status"><span class="status-dot"></span><span data-i18n="hero.status">Open to collaboration</span></div>
       <p class="hero-greet mono"><span class="prompt">&gt;</span> <span data-i18n="hero.greet">Hi, I am</span></p>
       <h1 class="hero-name glitch" data-text="Ho Nguyen Thien Vu" data-i18n="hero.name">Ho Nguyen Thien Vu</h1>
       <h2 class="hero-title"><span class="grad-text" data-i18n="hero.title">AI Engineer &amp; AI Automation Specialist</span></h2>
@@ -875,11 +879,11 @@ const LINKS = {
 const I18N = {
   en: {
     'meta.title': 'Ho Nguyen Thien Vu — AI Engineer & AI Automation Specialist',
-    'nav.about': 'About', 'nav.experience': 'Experience', 'nav.projects': 'Projects',
+    'nav.home': 'Thiên Vũ — Home', 'nav.about': 'About', 'nav.experience': 'Experience', 'nav.projects': 'Projects',
     'nav.skills': 'Skills', 'nav.publication': 'Publication', 'nav.contact': 'Contact',
     'nav.resume': 'Download CV',
 
-    'hero.status': 'AI Transformation Specialist @ Sharon Company',
+    'hero.status': 'Open to collaboration',
     'hero.greet': 'Hi, I am',
     'hero.name': 'Ho Nguyen Thien Vu',
     'hero.title': 'AI Engineer & AI Automation Specialist',
@@ -940,11 +944,11 @@ const I18N = {
   },
   vi: {
     'meta.title': 'Hồ Nguyễn Thiên Vũ — Kỹ sư AI & Chuyên gia Tự động hoá AI',
-    'nav.about': 'Giới thiệu', 'nav.experience': 'Kinh nghiệm', 'nav.projects': 'Dự án',
+    'nav.home': 'Thiên Vũ — Trang chủ', 'nav.about': 'Giới thiệu', 'nav.experience': 'Kinh nghiệm', 'nav.projects': 'Dự án',
     'nav.skills': 'Kỹ năng', 'nav.publication': 'Công bố', 'nav.contact': 'Liên hệ',
     'nav.resume': 'Tải CV',
 
-    'hero.status': 'Chuyên viên Chuyển đổi AI @ Sharon Company',
+    'hero.status': 'Sẵn sàng hợp tác',
     'hero.greet': 'Xin chào, tôi là',
     'hero.name': 'Hồ Nguyễn Thiên Vũ',
     'hero.title': 'Kỹ sư AI & Chuyên gia Tự động hoá AI',
@@ -1023,11 +1027,11 @@ const EXPERIENCE = [
     company: 'Sharon Company Limited', url: '', location: { en: 'Ho Chi Minh City, Vietnam', vi: 'TP. Hồ Chí Minh, Việt Nam' },
     role: { en: 'AI Transformation Specialist', vi: 'Chuyên viên Chuyển đổi AI' },
     type: { en: 'Full-time', vi: 'Toàn thời gian' },
-    period: { en: 'Jun 2026 — Present', vi: '06/2026 — Hiện tại' }, current: true,
+    period: { en: 'Jun 2026 — Nov 2026', vi: '06/2026 — 11/2026' }, current: false,
     stack: ['Python', 'JavaScript', 'n8n', 'REST APIs', 'Webhooks', 'OCR', 'LLMs', 'PostgreSQL', 'Docker'],
     bullets: {
-      en: ['Analyze and map cross-department operational workflows, translating business requirements into practical AI-enabled automation solutions.',
-           'Architect and deploy scalable Business Process Automation (BPA) systems, integrating APIs, OCR/LLM extraction, databases, validation, retries, logging and human-in-the-loop review.'],
+      en: ['Analyzed and mapped cross-department operational workflows, translating business requirements into practical AI-enabled automation solutions.',
+           'Architected and deployed scalable Business Process Automation (BPA) systems, integrating APIs, OCR/LLM extraction, databases, validation, retries, logging and human-in-the-loop review.'],
       vi: ['Phân tích và mô hình hoá quy trình vận hành liên phòng ban, chuyển hoá yêu cầu nghiệp vụ thành các giải pháp tự động hoá ứng dụng AI thiết thực.',
            'Thiết kế và triển khai hệ thống Tự động hoá Quy trình Nghiệp vụ (BPA) có khả năng mở rộng, tích hợp API, trích xuất OCR/LLM, cơ sở dữ liệu, kiểm tra dữ liệu, cơ chế retry, logging và vòng duyệt human-in-the-loop.'],
     },
