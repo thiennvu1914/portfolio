@@ -1,7 +1,7 @@
 import { facts, notices } from './assistant/profile.js';
 import { checkedPlan, guard, localSearch, language } from './assistant/policy.js';
 
-const api = 'https://thienvu-assistant.thiennvu1914.workers.dev';
+const api = 'https://portfolio.thiennvu1914.workers.dev';
 const ui = {
   vi: {
     title:'Hỏi về Thiên Vũ', input:'Hỏi về Thiên Vũ…', send:'Gửi câu hỏi', reset:'Xóa cuộc trò chuyện',
